@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Star War</title>
+    <link rel="stylesheet" href="estilo.css">
+    <style>
+        * {
+            /* otro comentario */
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+            background-image: url(img/sw_fondo.jpg);
+            /*insercion de fondo de imagen*/
+            color: white;
+        }
+
+        :root {
+            --color1: #F5E959;
+            --color2: #504912;
+            --color: #000000;
+        }
+
+        #principal {
+            /* border:1px solid white; */
+            width: 80%;
+            margin: 25px auto;
+            /*centrado horizontal y 25 px de arriba y abajo*/
+        }
+
+        #cabecera {
+            border: 1px solid white;
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            /*Alineacion horizontal*/
+            align-items: center;
+            /*Alineacion vertical*/
+        }
+
+        #cabecera img {
+            width: 200px;
+            margin: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            padding: 20px
+        }
+
+        #contenido3 {
+            border: 1px solid white;
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+
+        }
+
+        .episodio {
+            width: 30%;
+            /* border:1px solid white; */
+            margin: 10px;
+            padding: 5px
+        }
+
+        .episodio img {
+            width: 90%;
+            display: block;
+            margin: auto;
+        }
+
+        .episodio h3 {
+            text-align: center;
+            color: var(--color1);
+            margin: 10px;
+        }
+
+        .episodio p {
+            padding: 5px;
+            text-align: justify;
+        }
+
+        #pie {
+            width: 80%;
+            margin: 20px auto;
+            border: 1px solid white;
+            text-align: center;
+            padding: 10px;
+        }
+
+        #pie img {
+            width: 400px
+        }
+
+        #pie p {
+            margin: 5px
+        }
+
+        #principal {
+            width: 80%;
+            margin: 20px auto;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div id="titulo3">
+        <h1>Star War - Trilogía Secuelas</h1>
+    </div>
+    <div id="contenido3">
+        <div class="episodio siete">
+            <img src="img/episodio7.jpeg" alt="episodio 7">
+            <h3>Episodio VII - El despertar de la Fuerza</h3>
+            <p>La trama se desarrolla 30 años después de los eventos de El retorno del Jedi, centrándose en nuevos
+                personajes como Rey, Finn y Poe Dameron, mientras el Imperio resurge y la Alianza Rebelde lucha por
+                su
+                supervivencia.</p>
+        </div>
+        <div class="episodio ocho">
+            <img src="img/episodio8.jpeg" alt="episodio 8">
+            <h3>Episodio VIII - Los últimos Jedi</h3>
+            <p>La historia continúa con la búsqueda de los últimos Jedi y la lucha contra el nuevo Imperio, mientras
+                los
+                personajes enfrentan desafíos que pondrán a prueba sus creencias y lealtades.</p>
+        </div>
+        <div class="episodio nueve">
+            <img src="img/episodio9.jpeg" alt="episodio 9">
+            <h3>Episodio IX - El ascenso de Skywalker</h3>
+            <p>El episodio final de la trilogía secuela se centra en la batalla final entre los restantes rebeldes y
+                el
+                nuevo Imperio, con el destino de la galaxia en juego.</p>
+        </div>
+
+    </div>
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Precuelas star war</title>
+    <link rel="stylesheet" href="estilo.css">
+    <style>
+        * {
+            /* otro comentario */
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+            background-image: url(img/sw_fondo.jpg);
+            /*insercion de fondo de imagen*/
+            color: white;
+        }
+
+        :root {
+            --color1: #F5E959;
+            --color2: #504912;
+            --color: #000000;
+        }
+
+        #principal {
+            /* border:1px solid white; */
+            width: 80%;
+            margin: 25px auto;
+            /*centrado horizontal y 25 px de arriba y abajo*/
+        }
+
+        #cabecera {
+            border: 1px solid white;
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            /*Alineacion horizontal*/
+            align-items: center;
+            /*Alineacion vertical*/
+        }
+
+        #cabecera img {
+            width: 200px;
+            margin: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            padding: 20px
+        }
+
+        #contenido1 {
+            border: 1px solid white;
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+
+        }
+
+        .episodio {
+            width: 30%;
+            /* border:1px solid white; */
+            margin: 10px;
+            padding: 5px
+        }
+
+        .episodio img {
+            width: 90%;
+            display: block;
+            margin: auto;
+        }
+
+        .episodio h3 {
+            text-align: center;
+            color: var(--color1);
+            margin: 10px;
+        }
+
+        .episodio p {
+            padding: 5px;
+            text-align: justify;
+        }
+
+        #pie {
+            width: 80%;
+            margin: 20px auto;
+            border: 1px solid white;
+            text-align: center;
+            padding: 10px;
+        }
+
+        #pie img {
+            width: 400px
+        }
+
+        #pie p {
+            margin: 5px
+        }
+
+        #principal {
+            width: 80%;
+            margin: 20px auto;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div id="titulo1">
+        <h1>Star War - Precuelas</h1>
+    </div>
+    <div id="contenido1">
+        <div class="episodio uno">
+            <img src="img/episodio1.jpeg" alt="episodio 1">
+            <h3>Episodio I - La amenaza fantasma</h3>
+            <p>La trama describe la historia de un grupo de guerrilleros conocidos como la Alianza Rebelde cuyo
+                objetivo es destruir la estación espacial Estrella de la Muerte, creada por el opresor Imperio
+                Galáctico. Desde una perspectiva general, la historia se enfoca en un joven granjero llamado Luke
+                Skywalker, quien, de forma repentina, se convertirá en un héroe conforme acompaña al Maestro Jedi
+                Obi-Wan Kenobi en una misión que lo llevará a unirse a la Alianza Rebelde para ayudarles a destruir
+                la estación espacial del Imperio.</p>
+        </div>
+        <div class="episodio dos">
+            <img src="img/episodio2.jpeg" alt="episodio 2">
+            <h3>Episodio II - El ataque de los clones</h3>
+            <p>La ficción de la película se sitúa tres años después de la destrucción de la estación espacial de
+                combate conocida como la Estrella de la Muerte, destrucción acaecida al final del episodio anterior,
+                Una Nueva Esperanza, estrenada en el año 1977. En El Imperio contraataca Luke Skywalker, Han Solo,
+                Leia Organa y el resto de la Alianza Rebelde son perseguidos por Darth Vader y las fuerzas de élite
+                del Imperio Galáctico. En este episodio se desarrolla la historia de amor entre Han y Leia, mientras
+                que Luke aprende más sobre los caminos de la Fuerza de la mano del maestro Yoda. Con Han y Leia
+                capturados por el Imperio, Luke luchará contra Darth Vader en una confrontación sin igual, pero
+                Vader esconde una terrible revelación.</p>
+        </div>
+        <div class="episodio tres">
+            <img src="img/espisodio3.jpeg" alt="episodio 3">
+            <h3>Episodio III - La venganza de los Sith</h3>
+            <p>"Hace mucho tiempo en una galaxia muy, muy lejana .Luke Skywalker ha regresado a Tatooine, su
+                planeta de origen, para intentar rescatar a su amigo Han Solo de las garras del malvado Jabba, el
+                Hutt. Pero Luke ignora que el IMPERIO GALÁCTICO ha comenzado en secreto la construcción de una nueva
+                estación espacial armada, más poderosa que la temida Estrella de la Muerte. Una vez terminada, este
+                arma suprema significará la aniquilación del pequeño grupo de rebeldes que lucha para restaurar la
+                libertad en la galaxia"</p>
+        </div>
+    </div>
+    </div>
+
+
+</body>
+
+</html>

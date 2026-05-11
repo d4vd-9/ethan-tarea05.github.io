@@ -1,0 +1,107 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Verdana, Geneva, sans-serif;
+    padding: 30px;
+}
+
+#contenedor {
+    width: 850px;
+    margin: auto;
+    ;
+    border: 2px solid #bdbdbd;
+    padding: 10px;
+}
+
+#cabecera {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+}
+
+#titulo h1 {
+    font-size: 30px;
+    font-family: Georgia, serif;
+    text-transform: uppercase;
+}
+
+#titulo h2 {
+    font-size: 22px;
+    font-family: Georgia, serif;
+    text-transform: uppercase;
+}
+
+#menu {
+    width: 520px;
+}
+
+#menu ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2px;
+    list-style: none;
+}
+
+#menu ul li a {
+    text-decoration: none;
+    color: black;
+    font-size: 11px;
+    padding: 5px 8px;
+    border-radius: 3px;
+}
+
+#menu ul li a i {
+    font-size: 10px;
+    margin-right: 4px;
+    color: black;
+}
+
+#menu ul li a:hover {
+    color: blue;
+    border-color: blue;
+}
+
+.linea {
+    margin: 10px 0;
+    border: 1px solid #cfcfcf;
+}
+
+#contenido {
+    border: 1px solid #bdbdbd;
+    background: white;
+    padding: 20px;
+}
+
+#logo {
+    margin-bottom: 25px;
+}
+
+#logo img {
+    width: 180px;
+}
+
+.articulo {
+    margin-bottom: 35px;
+}
+
+.subtitulo {
+    color: blue;
+    margin-bottom: 10px;
+    font-size: 18px;
+}
+
+.articulo ol {
+    margin-left: 20px;
+}
+
+.articulo ol li {
+    margin-bottom: 10px;
+    font-size: 14px;
+    line-height: 1.5;
+}
